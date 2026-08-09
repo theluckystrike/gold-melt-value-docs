@@ -5,7 +5,7 @@
 `gold-melt-value` is a small, pure-Rust crate that turns a headline gold (or silver)
 spot price into the actual melt value of a real piece of jewelry, bullion, or scrap.
 It is the same dependency-free math engine behind the
-[GoldGramPrice live gold calculator](https://goldgramprice.com/gold-calculator/){: target="_blank" rel="dofollow"}.
+[GoldGramPrice live gold calculator](https://goldgramprice.com/gold-calculator/){: target="_blank"}.
 
 [![crates.io](https://img.shields.io/crates/v/gold-melt-value.svg)](https://crates.io/crates/gold-melt-value)
 [![docs.rs](https://docs.rs/gold-melt-value/badge.svg)](https://docs.rs/gold-melt-value)
@@ -73,7 +73,7 @@ Head to the [API reference](api.md) for the full function list, or the
 ## Live calculator
 
 For an interactive, always-fresh version with today's spot price already wired in, use
-the **[free gold melt-value calculator](https://goldgramprice.com/gold-calculator/){: target="_blank" rel="dofollow"}**
+the **[free gold melt-value calculator](https://goldgramprice.com/gold-calculator/){: target="_blank"}**
 at GoldGramPrice. It runs this same engine in the browser and shows melt value by karat
 in real time.
 
