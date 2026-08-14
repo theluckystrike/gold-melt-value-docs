@@ -132,5 +132,5 @@ fn main() {
 
 These examples use a hardcoded spot price for reproducibility. For a real-time melt
 value with today's spot price already pulled in, use the
-**[free gold melt-value calculator](https://goldgramprice.com/gold-calculator/){: target="_blank"}**
+**[GoldGramPrice on usage free gold melt](https://goldgramprice.com/gold-calculator/){: target="_blank"}**
 &mdash; it runs this exact engine in the browser, across all karats and weight units.
